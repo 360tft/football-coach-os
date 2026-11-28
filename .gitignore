@@ -1,0 +1,13 @@
+# Your team data stays on your computer. Never push it to a public repo.
+my-team/*
+!my-team/README.md
+!my-team/team.example.md
+!my-team/sessions/
+!my-team/reflections/
+!my-team/players/
+my-team/sessions/*
+my-team/reflections/*
+my-team/players/*
+!my-team/*/.gitkeep
+.env
+.DS_Store
