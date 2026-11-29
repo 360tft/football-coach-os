@@ -33,6 +33,9 @@ The skills live in `.claude/skills/`. Use the matching one when the coach asks:
 - Notes about a player: `player-feedback`
 - Writing to parents: `parent-message`
 - Who came to training: `training-register`
+- Fair minutes in a match: `equal-game-time`
+- Preparing for a match: `match-day-plan`
+- A game for one skill: `small-sided-game`
 
 If a request fits no skill, help anyway, using the team file.
 
