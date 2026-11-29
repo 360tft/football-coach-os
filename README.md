@@ -88,7 +88,7 @@ Follow your club's and your football association's safeguarding policy at all ti
 
 ## Only want the skills?
 
-The first five skills are in [360tft/football-ai-skills](https://github.com/360tft/football-ai-skills), ready to add to Claude on the web or to any other project.
+The same skills are in [360tft/football-ai-skills](https://github.com/360tft/football-ai-skills), ready to add to Claude on the web or to any other project.
 
 ## Who made it
 
