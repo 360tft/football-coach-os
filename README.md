@@ -25,8 +25,15 @@ You do not need to know how to code.
 | `player-feedback` | "Feedback note for JS for their parents" | A short, fair note: what they do well, one thing to work on, how to practise it |
 | `parent-message` | "Message the parents, training is cancelled" | A clear draft for the group chat that you read, change and send yourself |
 | `training-register` | "Register: all in except AB and Sam" | Attendance saved to a CSV file, and a report of who has missed sessions |
+| `equal-game-time` | "Sub plan: 10 players, 7v7, 40 minutes" | A rotation table where every player gets a fair share of minutes |
+| `match-day-plan` | "Match prep for our next game" | A one-page plan: shape, roles, team talk, half time questions |
+| `small-sided-game` | "A game to practise finishing" | A small-sided game with one rule linked to the skill |
 
 Claude also follows the rules in [`CLAUDE.md`](CLAUDE.md): it knows your team from `my-team/team.md`, uses British English, and keeps children's details to first names or initials.
+
+## Your first win in 10 minutes
+
+Follow Quick start below, then type `Plan a 60 minute session for 12 U10s on passing`. You get a session you can run at your next training.
 
 ## Quick start
 
@@ -81,7 +88,7 @@ Follow your club's and your football association's safeguarding policy at all ti
 
 ## Only want the skills?
 
-The same five skills are in [360tft/football-ai-skills](https://github.com/360tft/football-ai-skills), ready to add to Claude on the web or to any other project.
+The same skills are in [360tft/football-ai-skills](https://github.com/360tft/football-ai-skills), ready to add to Claude on the web or to any other project.
 
 ## Who made it
 
