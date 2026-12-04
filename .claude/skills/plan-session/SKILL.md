@@ -12,7 +12,7 @@ Build one training session a grassroots coach can run straight from the page.
 Read `my-team/team.md` first if it exists. Ask only for what is missing, one question at a time:
 
 1. Age group (for example U8, U11, U14).
-2. How many players you expect, and how many coaches or helpers.
+2. How many players you expect, and how many helpers or assistants.
 3. How long the session is.
 4. The space: full pitch, half pitch, a third, a hall or a small grass area.
 5. Equipment: balls, cones, bibs, goals (size and how many).
@@ -42,11 +42,11 @@ Use this layout:
 Session: <topic>, <age group>, <players> players, <minutes> minutes
 Focus: <one sentence the players could repeat back>
 
-1. Arrival game (<minutes>) - what to set up, how it works, 2 coaching points
-2. Practice (<minutes>) - set-up with sizes in metres, how it works, 2 coaching points,
+1. Arrival game (<minutes>): what to set up, how it works, 2 coaching points
+2. Practice (<minutes>): set-up with sizes in metres, how it works, 2 coaching points,
    make it easier / make it harder
-3. Game (<minutes>) - the match with one condition linked to the focus
-4. Finish (<minutes>) - 2 questions to ask the players
+3. Game (<minutes>): the match with one condition linked to the focus
+4. Finish (<minutes>): 2 questions to ask the players
 
 Kit list: <balls, cones, bibs, goals>
 If 2 fewer players: <change>
