@@ -13,6 +13,7 @@ FootballGPT is a football coaching assistant. Its connector (an MCP server) lets
 - build a development plan for one player
 - list your saved sessions, match preparations and reflections
 
+Connector overview: <https://footballgpt.co/mcp>
 The full list and what each tool can read: <https://footballgpt.co/help/mcp>
 
 You need a FootballGPT account. What you can use depends on your account.

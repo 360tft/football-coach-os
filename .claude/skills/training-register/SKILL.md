@@ -24,7 +24,7 @@ The squad list lives in `my-team/team.md` under "Squad".
 
 ## 2. Take the register
 
-Coaches usually say it fast: "All in except AB and Sam, CD injured." Turn that into one row per player in the squad.
+You usually say it fast: "All in except AB and Sam, CD injured." Turn that into one row per player in the squad.
 
 - Everyone in the squad not named as missing is `present`.
 - If a name is not in the squad list, ask whether it is a new player or a typo before you write it.

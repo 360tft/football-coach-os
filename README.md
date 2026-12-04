@@ -4,11 +4,11 @@ A free starter kit that turns Claude into a coaching assistant for your grassroo
 
 You download this folder, open it with Claude Code, answer a few questions about your team, and Claude can then plan sessions, help you reflect after matches, write player feedback, draft messages to parents and keep your training register.
 
-**[Join AI Football Skool (free)](https://www.skool.com/aifootball)** for the step-by-step lesson, help when you get stuck, and other coaches sharing what they built.
+**[Join AI Football Skool (free)](https://www.skool.com/aifootball)** for the step-by-step lesson, help when you get stuck, and other football people sharing what they built.
 
 ## Who it is for
 
-Volunteer and grassroots coaches who:
+Volunteers and grassroots managers who:
 
 - coach one team, any age from under 7 to adult
 - have a computer (Mac, Windows or Linux)
@@ -56,7 +56,7 @@ Follow Quick start below, then type `Plan a 60 minute session for 12 U10s on pas
 
 ## Connect FootballGPT (optional)
 
-FootballGPT can plug into Claude so it can search a practice library, build session plans and create animated practices that save to your FootballGPT account. It needs a FootballGPT account. Steps are in [`connections.md`](connections.md).
+FootballGPT can plug into Claude via MCP so it can search a practice library, build session plans and create animated practices that save to your FootballGPT account. It needs a FootballGPT account. Overview: <https://footballgpt.co/mcp>. Full steps are in [`connections.md`](connections.md).
 
 ## What is in the folder
 
@@ -64,7 +64,7 @@ FootballGPT can plug into Claude so it can search a practice library, build sess
 football-coach-os/
   CLAUDE.md            How Claude behaves as your coaching assistant
   connections.md       How to connect FootballGPT
-  .claude/skills/      The five skills, one folder each
+  .claude/skills/      The eight skills, one folder each
   my-team/
     team.example.md    An example team file (made-up details)
     team.md            Your team file (created at setup, never pushed)

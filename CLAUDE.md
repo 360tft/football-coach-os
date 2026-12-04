@@ -18,7 +18,7 @@ Ask these questions one at a time. Wait for each answer.
 4. Squad list: first names or initials only. Tell the coach not to give surnames.
 5. How often you train, how long, and where (pitch size, indoor or outdoor).
 6. Equipment you usually have.
-7. How many other coaches or helpers you have.
+7. How many helpers or assistants you have.
 8. What you most want the players to get better at this season.
 9. How you like messages to parents to sound, and how you sign off.
 
