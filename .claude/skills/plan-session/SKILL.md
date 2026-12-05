@@ -12,7 +12,7 @@ Build one training session a grassroots coach can run straight from the page.
 Read `my-team/team.md` first if it exists. Ask only for what is missing, one question at a time:
 
 1. Age group (for example U8, U11, U14).
-2. How many players you expect, and how many coaches or helpers.
+2. How many players you expect, and how many helpers or assistants.
 3. How long the session is.
 4. The space: full pitch, half pitch, a third, a hall or a small grass area.
 5. Equipment: balls, cones, bibs, goals (size and how many).
