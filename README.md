@@ -53,7 +53,7 @@ If 2 fewer players: use 2 teams of 5 and no defenders in the middle
 
 ## Quick start
 
-1. Install Claude Code. Instructions: <https://docs.claude.com/en/docs/claude-code/overview>
+1. Install Claude Code: [Claude Code overview](https://code.claude.com/docs/en/overview)
 2. Download this folder. Either select **Code** then **Download ZIP** on this page and unzip it, or run:
 
    ```
