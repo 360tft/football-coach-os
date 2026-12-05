@@ -42,11 +42,11 @@ Use this layout:
 Session: <topic>, <age group>, <players> players, <minutes> minutes
 Focus: <one sentence the players could repeat back>
 
-1. Arrival game (<minutes>) - what to set up, how it works, 2 coaching points
-2. Practice (<minutes>) - set-up with sizes in metres, how it works, 2 coaching points,
+1. Arrival game (<minutes>): what to set up, how it works, 2 coaching points
+2. Practice (<minutes>): set-up with sizes in metres, how it works, 2 coaching points,
    make it easier / make it harder
-3. Game (<minutes>) - the match with one condition linked to the focus
-4. Finish (<minutes>) - 2 questions to ask the players
+3. Game (<minutes>): the match with one condition linked to the focus
+4. Finish (<minutes>): 2 questions to ask the players
 
 Kit list: <balls, cones, bibs, goals>
 If 2 fewer players: <change>

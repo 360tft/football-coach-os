@@ -28,12 +28,28 @@ You do not need to know how to code.
 | `equal-game-time` | "Sub plan: 10 players, 7v7, 40 minutes" | A rotation table where every player gets a fair share of minutes |
 | `match-day-plan` | "Match prep for our next game" | A one-page plan: shape, roles, team talk, half time questions |
 | `small-sided-game` | "A game to practise finishing" | A small-sided game with one rule linked to the skill |
+| `team-audit` | "Audit my team" | A check of your team file and which skills you use, with one fix to do first |
+| `level-up` | "Level up" | The next skill to try, picked from what is in your team file |
 
 Claude also follows the rules in [`CLAUDE.md`](CLAUDE.md): it knows your team from `my-team/team.md`, uses British English, and keeps children's details to first names or initials.
 
 ## Your first win in 10 minutes
 
 Follow Quick start below, then type `Plan a 60 minute session for 12 U10s on passing`. You get a session you can run at your next training.
+
+This is the shape of the answer (made-up team, see [`examples/`](examples/) for more):
+
+```
+Session: Passing and receiving, U10, 12 players, 60 minutes
+Focus: Pass, then move to a new space.
+
+1. Arrival game (10): 4 small grids, 3 players per grid, 1 ball. Pass to a team mate, then
+   find a new space. Coaching points: look before you pass, use the inside of the foot.
+2. Practice (20): 20 x 20 metres, 3 teams of 4. Two teams keep the ball, one defends.
+   ...
+Kit list: 12 balls, 30 cones, 2 sets of bibs
+If 2 fewer players: use 2 teams of 5 and no defenders in the middle
+```
 
 ## Quick start
 
@@ -53,6 +69,7 @@ Follow Quick start below, then type `Plan a 60 minute session for 12 U10s on pas
 
 4. Type: `Set up my team`. Claude asks you about your team, one question at a time, and writes `my-team/team.md`.
 5. Try a skill: `Plan a session for next training`.
+6. After a few weeks, type `Audit my team`, then `Level up`. Claude reads your files and tells you what to add next.
 
 ## Connect FootballGPT (optional)
 
@@ -64,7 +81,8 @@ FootballGPT can plug into Claude so it can search a practice library, build sess
 football-coach-os/
   CLAUDE.md            How Claude behaves as your coaching assistant
   connections.md       How to connect FootballGPT
-  .claude/skills/      The five skills, one folder each
+  .claude/skills/      The ten skills, one folder each
+  examples/            Sample answers for a made-up team
   my-team/
     team.example.md    An example team file (made-up details)
     team.md            Your team file (created at setup, never pushed)
@@ -75,6 +93,10 @@ football-coach-os/
 ```
 
 Everything in `my-team/` except the example stays on your computer. The `.gitignore` file stops it going to GitHub if you put your copy online.
+
+## What is new in v2
+
+Two skills read your own files and tell you what to do next: `team-audit` and `level-up`. See [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Your players' details
 
@@ -88,7 +110,7 @@ Follow your club's and your football association's safeguarding policy at all ti
 
 ## Only want the skills?
 
-The same skills are in [360tft/football-ai-skills](https://github.com/360tft/football-ai-skills), ready to add to Claude on the web or to any other project.
+The eight coaching skills are also in [360tft/football-ai-skills](https://github.com/360tft/football-ai-skills), ready to add to Claude on the web or to any other project.
 
 ## Who made it
 
