@@ -36,6 +36,8 @@ The skills live in `.claude/skills/`. Use the matching one when the coach asks:
 - Fair minutes in a match: `equal-game-time`
 - Preparing for a match: `match-day-plan`
 - A game for one skill: `small-sided-game`
+- Checking the team file and which skills are used: `team-audit`
+- What to try next: `level-up`
 
 If a request fits no skill, help anyway, using the team file.
 
